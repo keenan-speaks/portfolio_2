@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K.S | Projects</title>
+    <link rel="icon" href="images/shadow_logo.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/main.css">
+</head>
+<body>
+<!-- Header -->
+ <header>
+    <h1>Keenan Speaks</h1>
+ </header>
+
+<!-- Main nav menu -->
+ <nav>
+    <!-- Hamburger -->
+     <input type="checkbox" id="nav-toggle">
+
+     <label for="nav-toggle" class="hamburger">&#9776;</label>
+
+     <!-- Nav Links -->
+     <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="projects.html" class="current">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+    </ul>
+ </nav>
+
+ <!-- Main and Sidebar-->
+  <main>
+    <!-- Projects Section -->
+     <section>
+        <h2>My Projects</h2>
+        <hr>
+
+        <!-- Container for Cards -->
+         <div class="projects-grid">
+        <!-- Project #1: Debian Homelab -->
+         <article class="project-card">
+            <h3>Debian Homelab</h3>
+
+         
+               <!-- Project Screenshot Placeholder -->
+                <div class="project-placeholder">
+                  <img src="images/homelab_preview.png" alt="Homelab Screenshot" class="project-image">
+                </div>
+
+
+     
+             <!-- Expandable Project Details -->
+              <details>
+                <summary>View Project Details</summary>
+
+                  <p>
+                     <strong>Overview: </strong>Built and configured a Debian Linux home server using Docker containers to host applications and manage personal media services.
+                  </p>
+
+                  <p>
+                     <strong>Features:</strong>
+                     Debian 13, Docker, Linux, Jellyfin, Tailscale. Configured applications, remote access, reverse proxy services, and media management tools.
+                  </p>
+
+              </details>
+              <!-- Homelab Github Repo -->
+               <div class="project-links">
+                  <a href="https://github.com/keenan-speaks/Homelab" class="project-link" target="_blank">Github Repository</a>
+               </div>
+         </article>
+
+            <!-- Project #2: Web Development -->
+            <article class="project-card">
+               <h3>Web Design</h3>
+
+               <!-- Project Screenshot Placeholder -->
+                <div class="project-placeholder">
+                  <img src="images/shadow_tribute.png" alt="Shadow Tribute Website" class="project-image">
+                </div>
+
+                <!-- Expandable Details -->
+                 <details>
+                  <summary>View Project Details</summary>
+                     <!-- Project description -->
+
+                     <p><strong>Overview: </strong>Designed and developed a personal tribute website dedicated to the best boy. Shadow.</p>
+
+                     <p><strong>Features: </strong>Responsive Web Design, JavaScript, Navigation Menu Animation.</p>
+                 </details>
+
+                 <!-- Project Links -->
+                  <div class="project-links">
+                     <!-- Github Repo -->
+                      <a href="https://github.com/keenan-speaks/shadow_tribute" class="project-link" target="_blank">Github Repository</a>
+
+
+                  <!-- Live Project Demo -->
+                   <a href="https://keenan-speaks.github.io/shadow_tribute/" class="project-link" target="_blank">Live Demo</a>
+                  </div>
+               </article>
+
+                  <!-- Project #3: Self-Study Journal -->
+                   <article class="project-card">
+                        <h3>Self Study Journal</h3>
+
+                        <!-- Project screenshot placeholder -->
+                        <div class="project-placeholder">
+                           <img src="images/self-study.png" alt="Self Study Journal" class="project-image">
+                        </div>
+
+                       
+                           <!-- Expandable Details -->
+                           <details>
+                              <summary>View Project Details</summary>
+
+                                 <p><strong>Overview: </strong>Created a personal wiki to track and document my progress while learning Python.</p>
+
+                                 <p><strong>Features: </strong>Documentation and Screenshots</p>
+                           </details>
+
+                           <!-- Project Links -->
+                            <div class="project-links">
+                              <a href="https://github.com/keenan-speaks/study-journal/wiki" class="project-link" target="_blank">GitHub Wiki</a>
+                            </div>
+                         
+                     </article>
+
+
+                  <!-- Project #4: Programming -->
+                  <article class="project-card">
+                     <h3>Programming</h3>
+
+                   <!-- Homelab Video Demo -->
+                  <video class="project-video" controls preload="metadata">
+                     <source src="video/peer_programming.mp4" type="video/mp4">
+                     Your Browser Does Not Support HTML Video!
+                  </video>
+
+
+                     <!-- Expandable project details -->
+                     <details>
+                        <summary>View Project Details</summary>
+                           <p><strong>Overview: </strong>Class Programming Project at TCL</p>
+                           <p><strong>Features: </strong>Track sales and Customer Seats</p>
+                     </details>
+
+                     <!-- Project Links -->
+                     <div class="project-links">
+                        <a href="https://github.com/keenan-speaks/theater" class="project-link" target="_blank">GitHub Repository</a>
+                     </div>
+                  </article>
+
+         </div>
+     </section>
+
+  </main>
+
+<!-- Footer -->
+ <footer>
+    <img src="images/shadow_logo.svg" alt="K.S. Shadow Logo" class="footer-logo">
+    <p>2026 &copy;</p>
+
+    <!-- Image Credits -->
+    <div class="image-credits">
+        <p>Photography:
+            <a href="https://unsplash.com/@brett_jordan" target="_blank">Brett Jordan</a> and
+            <a href="https://unsplash.com/@hendrik_cornelissen" target="_blank">Hendrik Cornelissen</a>
+            via Unsplash.
+        </p>
+    </div>
+ </footer>
+
+</body>
+</html>

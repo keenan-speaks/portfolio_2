@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K.S. | Education</title>
+    <link rel="icon" href="images/shadow_logo.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/main.css">
+</head>
+<body>
+<!-- Header -->
+ <header>
+    <h1>Keenan Speaks</h1>
+ </header>
+
+<!-- Main nav menu -->
+ <nav>
+    <!-- Hamburger -->
+     <input type="checkbox" id="nav-toggle">
+
+     <label for="nav-toggle" class="hamburger">&#9776;</label>
+
+     <!-- Nav Links -->
+     <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="education.html" class="current">Education</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+    </ul>
+ </nav>
+
+ <!-- Main and Sidebar-->
+  <main>
+    <!-- Education Section -->
+    <section>
+        <h2>Education</h2>
+        <hr style="width:100%; border:0; border-top: 2px solid navy;">
+
+        <!-- Carousel -->
+        <div class="carousel">
+
+            <!-- Slide 1: USCB -->
+             <div class="education-slide active">
+                <h3>University of South Carolina Beaufort</h3>
+                <p><strong>Information Science & Technology<br>Cybersecurity Concentration</strong></p>
+                <div class="course-box">
+                    <p><strong>***In Progress***</strong></p>
+                    <!-- Relevant Coursework -->
+                    <h4 style="text-decoration: underline 3.5px solid black;">Relevant Coursework</h4>
+                    <ul class="coursework">
+                        <li>Introduction to Computer Science</li>
+                        <li>Introduction to Computer Security</li>
+                        <li>HTML and CSS</li>
+                        <li>Precalculus</li>
+                    </ul>
+                </div>
+             </div>
+
+            <!-- Slide 2: TCL -->
+
+             <div class="education-slide">
+                <h3>Technical College of The Lowcountry</h3>
+
+                <!-- Degree Image -->
+                <p><strong>Associate Degree In Computer Technology<br>Summa Cum Laude</strong></p>
+
+                <!-- Degree pic -->
+                 <img class="education-image" src="images/associate_degree.webp" alt="Associate Degree In Computer Technology (TCL)">
+             
+
+             <!-- Verification Link -->
+            <p>
+                <a href="https://www.parchment.com/lp/award/1c102b1a-f4f8-4c3f-bf0f-378e78fbdd0c" target="_blank">Verify Credential</a>
+            </p>
+
+            
+
+            </div>
+
+             <!-- Slide 3: Web Dev Cert -->
+              <div class="education-slide">
+                <h3>Technical College of The Lowcountry</h3>
+                <p><strong>Web Developer Certificate</strong></p>
+
+
+                <!-- Cert Image -->
+                <img src="images/web_developer_page-0001.webp" alt="Web Development Certificate" class="education-image">
+
+                <!-- Cert Verfication Link -->
+                <p>
+                    <a href="https://www.parchment.com/lp/award/25f7c0c7-3fbc-482c-8822-d3876bddf5b1" target="_blank">Verify Credential</a>
+                </p>
+
+              </div>
+
+            <!-- Slide 4: Advanced Programming Cert -->
+             <div class="education-slide">
+                <h3>Technical College of The Lowcountry</h3>
+                <p><strong>Advanced Programming Certificate</strong></p>
+
+                <!-- Cert Image -->
+                 <img src="images/programming_page-0001.webp" alt="Advanced Programming Certificate" class="education-image">
+
+                 <!-- Certification Verification Link -->
+                    <p>
+                        <a href="https://www.parchment.com/lp/award/a6c17c1e-5b13-4888-84f2-2769590626b7" target="_blank">Verify Credential</a>
+                    </p>
+             </div>
+
+            <!-- Slide 5: Phi Theta Kappa -->
+             <div class="education-slide">
+                <h3>Phi Theta Kappa Honor Society</h3>
+                 <p><strong>Academic Honor Society</strong></p>
+                <!-- Honor Society Image -->
+                 <img class="education-image" src="images/phi_theta_kappa.webp" alt="">
+               
+                <!-- View (Can't get into PTK site right now) -->
+            <p>
+                <a href="./images/phi_theta_kappa.webp" target="_blank">View Certificate</a>
+            </p>
+             </div>
+        </div>
+
+        <!-- Carousel Nav buttons -->
+         <div class="carousel-controls">
+            <button type="button" id="previous">Previous</button>
+            <button type="button" id="next">Next</button>
+         </div>
+
+    </section>
+
+  </main>
+
+<!-- Footer -->
+ <footer>
+    <img src="images/shadow_logo.svg" alt="K.S. Shadow Logo" class="footer-logo">
+    <p>2026 &copy;</p>
+
+    <!-- Image Credits -->
+    <div class="image-credits">
+        <p>Photography:
+            <a href="https://unsplash.com/@brett_jordan" target="_blank">Brett Jordan</a> and
+            <a href="https://unsplash.com/@hendrik_cornelissen" target="_blank">Hendrik Cornelissen</a>
+            via Unsplash.
+        </p>
+    </div>
+ </footer>
+
+ <script>
+    // Find all education slides
+    const slides = document.querySelectorAll(".education-slide");
+
+    // Start with the first slide
+    let currentSlide = 0;
+
+    // Display the currently selected slide 
+    function showSlide(index) {
+        slides.forEach(slide => {
+            slide.classList.remove("active");
+        });
+
+        slides[index].classList.add("active");
+    }
+
+    // Next button
+    document.getElementById("next").addEventListener("click", function() {
+        currentSlide = (currentSlide + 1) % slides.length;
+        showSlide(currentSlide);
+    });
+
+    // Previous button
+    document.getElementById("previous").addEventListener("click", function(){
+        currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+        showSlide(currentSlide);
+    });
+
+</script>
+
+</body>
+</html>
