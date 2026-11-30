@@ -8,9 +8,9 @@ A responsive portfolio showcasing my educational background, technical skills, p
 
 ## 🔗 Live Website
 
-[Explore My Portfolio](https://keenan-speaks.github.io/portfolio/)
+[My Portfolio](https://keenan-speaks.github.io/portfolio_2/)
 
-## 📸 Website Preview
+## 📸 Website Screenshots
 
 ### Homepage
 
