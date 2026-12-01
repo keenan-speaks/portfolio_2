@@ -72,5 +72,16 @@ portfolio/
 
 Developed as a final project for the HTML and CSS course at the University of South Carolina Beaufort.
 
-This project demonstrates practical web development skills, responsive design principles, and interactive client-side programming.
+This project demonstrates practical web development skills, responsive design principles, and interactive client-side programming. 
+
+## Resources
+
+# Colt Steele CSS GRID
+<https://www.coltsteele.com/tutorials/mastering-css-grid>
+<img width="300" height="637" alt="image" src="https://github.com/user-attachments/assets/fa59048e-9a01-47f3-a2e0-5659663089fc" />
+
+# Flexbox Froggy
+<https://flexboxfroggy.com/>
+<img width="300" height="637" alt="image" src="https://github.com/user-attachments/assets/2b172dd5-9eb2-47cf-b67f-5fd89c77769b" />
+
 
