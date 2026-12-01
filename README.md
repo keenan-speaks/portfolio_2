@@ -30,7 +30,11 @@ A responsive portfolio showcasing my educational background, technical skills, p
 
 ### Mobile Experience
 
+#### Default View
+
 <img src="screenshots/mobile.png" alt="Mobile portfolio preview" width="300">
+
+#### Mobile View
 
 <img width="874" height="2347" alt="image" src="https://github.com/user-attachments/assets/7370e5df-a958-4b19-94d8-c97d65ef0dc6" />
 
@@ -54,6 +58,8 @@ A responsive portfolio showcasing my educational background, technical skills, p
 - Font Awesome
 - Git and GitHub
 - GitHub Pages
+- Visual Studio Code
+- Mozilla Firefox Dev tools 
 
 ## 📂 Project Structure
 
@@ -77,7 +83,7 @@ Developed as a final project for the HTML and CSS course at the University of So
 
 This project demonstrates practical web development skills, responsive design principles, and interactive client-side programming. 
 
-## Resources
+## 📚 Resources
 
 ### Colt Steele CSS GRID Tutorial
 <https://www.coltsteele.com/tutorials/mastering-css-grid>\
