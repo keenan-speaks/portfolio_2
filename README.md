@@ -32,6 +32,9 @@ A responsive portfolio showcasing my educational background, technical skills, p
 
 <img src="screenshots/mobile.png" alt="Mobile portfolio preview" width="300">
 
+<img width="874" height="2347" alt="image" src="https://github.com/user-attachments/assets/7370e5df-a958-4b19-94d8-c97d65ef0dc6" />
+
+
 ## ⚡ Features
 
 - Mobile-first responsive design
