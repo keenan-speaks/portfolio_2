@@ -63,7 +63,7 @@ portfolio/
 ├── education.html
 ├── projects.html
 ├── skills.html
-├── style/
+├── style/main.css
 ├── images/
 ├── video/
 ├── documents/
