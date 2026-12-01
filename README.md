@@ -77,11 +77,12 @@ This project demonstrates practical web development skills, responsive design pr
 ## Resources
 
 # Colt Steele CSS GRID
-<https://www.coltsteele.com/tutorials/mastering-css-grid>
-<img width="500" height="637" alt="image" src="https://github.com/user-attachments/assets/fa59048e-9a01-47f3-a2e0-5659663089fc" />
+<https://www.coltsteele.com/tutorials/mastering-css-grid>\
+<img width="1366" height="651" alt="image" src="https://github.com/user-attachments/assets/3f5fe0b8-d570-4276-8d03-a429c7dfe722" />
 
 # Flexbox Froggy
-<https://flexboxfroggy.com/>
-<img width="500" height="637" alt="image" src="https://github.com/user-attachments/assets/2b172dd5-9eb2-47cf-b67f-5fd89c77769b" />
+<https://flexboxfroggy.com/>\
+<img width="1366" height="651" alt="image" src="https://github.com/user-attachments/assets/bff6043c-f904-4d28-92a9-d41f2f714403" />
+
 
 
