@@ -59,7 +59,9 @@ A responsive portfolio showcasing my educational background, technical skills, p
 - Git and GitHub
 - GitHub Pages
 - Visual Studio Code
-- Mozilla Firefox Dev tools 
+- Mozilla Firefox Dev tools
+- CANVAS
+- GIMP (GNU Image Manipulation Program)
 
 ## 📂 Project Structure
 
