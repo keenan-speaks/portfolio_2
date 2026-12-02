@@ -60,6 +60,7 @@ A responsive portfolio showcasing my educational background, technical skills, p
 - GitHub Pages
 - Visual Studio Code
 - Mozilla Firefox Dev tools
+- Color Picker
 - CANVAS
 - GIMP (GNU Image Manipulation Program)
 
