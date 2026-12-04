@@ -8,8 +8,6 @@ A responsive portfolio showcasing my educational background, technical skills, p
 
 ## 🔗 Live Website
 
-<a href="https://keenan-speaks.github.io/portfolio_2/" target="_blank">My Portfolio</a>
-
 [My Portfolio](https://keenan-speaks.github.io/portfolio_2/)
 
 ## 📸 Website Screenshots
